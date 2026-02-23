@@ -1,0 +1,55 @@
+# config.yaml - Configuration for genus counting script
+
+# ======================================================
+# 1. Before Vector Removal
+# ======================================================
+before_vector:
+  # Base directory path (please update to your actual path)
+  base_dir: "before_vector"
+  
+  structure:
+    # Tool Name             # Sub-directory (Clean names without numbers)
+    "QIIME 2":              "QIIME_2"
+    "PathSeq":              "PathSeq"
+    "MetaPhlAn":            "MetaPhlAn_4"
+    "MetaPhyler":           "MetaPhyler"
+    "mOTUs3":               "mOTUs3"
+    "FOCUS":                "FOCUS"
+    "Sourmash":             "Sourmash"
+    "DUDes":                "DUDes"
+    "Centrifuge":           "Centrifuge"
+    "Kaiju":                "Kaiju"
+    # Note: Kraken output path might differ, adjust as needed
+    "Kraken2":              "Kraken_2/kraken2_results"
+    "Bracken (Kraken2)":    "Kraken_2/kraken2_results"
+    "KrakenUniq":           "KrakenUniq/kraken_results"
+    "Bracken (KrakenUniq)": "KrakenUniq/kraken_results"
+    "HUMAnN3":              "HUMAnN3"
+    "Tipp3":                "Tipp3"
+    "Taxy":                 "Taxy"
+
+# ======================================================
+# 2. After Vector Removal
+# ======================================================
+after_vector:
+  # Base directory path (please update to your actual path)
+  base_dir: "after_vector"
+  
+  structure:
+    "QIIME 2":              "QIIME_2"
+    "PathSeq":              "PathSeq"
+    "MetaPhlAn":            "MetaPhlAn_4"
+    "MetaPhyler":           "MetaPhyler"
+    "mOTUs3":               "mOTUs3"
+    "FOCUS":                "FOCUS"
+    "Sourmash":             "Sourmash"
+    "DUDes":                "DUDes"
+    "Centrifuge":           "Centrifuge"
+    "Kaiju":                "Kaiju"
+    "Kraken2":              "Kraken_2"
+    "Bracken (Kraken2)":    "Kraken_2"
+    "KrakenUniq":           "KrakenUniq"
+    "Bracken (KrakenUniq)": "KrakenUniq"
+    "HUMAnN3":              "HUMAnN3"
+    "Tipp3":                "Tipp3"
+    "Taxy":                 "Taxy"
